@@ -2,17 +2,18 @@
 <html lang="fr"><head><meta charset="utf-8"><title>Mes cartes Pokémon</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap">
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0c0a10"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mes cartes"><link rel="apple-touch-icon" href="icone.png"><link rel="icon" href="icone.png"><link rel="stylesheet" href="style.css?v=0235dfa806"><script>window.VITRINE=1</script></head><body>
-<header class="top"><h1>Mes cartes Pokémon</h1><div class="add" hidden><input id="q"><ul id="res" hidden></ul></div></header>
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0c0a10"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mes cartes"><link rel="apple-touch-icon" href="icone.png"><link rel="icon" href="icone.png"><link rel="stylesheet" href="style.css?v=e6241f3f8f"><script>window.VITRINE=1</script></head><body>
+<header class="top"><h1>Mes cartes Pokémon</h1><button id="cb">Classeur</button><div class="add" hidden><input id="q"><ul id="res" hidden></ul></div></header>
 <div class="tick" aria-hidden="true"><div id="tick"></div></div>
 <p class="note" id="note" hidden></p>
 <main>
 <section class="port"><div class="sum"><h2>Portefeuille</h2><div id="total" class="num">…</div><p id="delta"></p><div id="chart"></div><p id="count"></p><button id="adv" hidden></button></div>
-<div class="bar"><select id="sort" aria-label="Trier ou filtrer les cartes"><option value="v">Les plus chères</option><option value="c">À grader en premier</option><option value="u">Les plus fortes hausses</option><option value="d">Les plus fortes baisses</option><option value="g">Seulement les gradées</option><option value="n">Par nom</option></select></div><div id="list"></div></section>
+<div class="bar"><select id="sort" aria-label="Trier les cartes"><optgroup label="Valeur"><option value="v">Prix</option><option value="u">Évolution sur un mois</option><option value="c">À grader en premier</option></optgroup><optgroup label="Rangement"><option value="co">Collection</option><option value="so">Date de sortie</option><option value="aj">Date d’ajout</option><option value="ra">Rareté</option><option value="ty">Type</option><option value="n">Nom</option><option value="g">Gradées d’abord</option></optgroup></select><button id="inv" aria-label="Inverser l’ordre"></button></div><div id="list"></div></section>
 <section class="stage" id="stage"><canvas id="gl" aria-label="Carte en trois dimensions, à faire tourner"></canvas><div id="flat" hidden></div>
 <div class="cap" id="cap"></div><p class="hint" id="hint">Fais glisser pour tourner la carte</p>
+<div class="sl" id="sl" role="group" aria-label="Voir la carte nue ou gradée" hidden></div><button id="gy" aria-pressed="false" hidden>Incliner</button>
 <div class="ctl"><button id="pv" aria-label="Carte précédente">←</button><button id="fl">Retourner</button><button id="zo">Zoomer</button><button id="fs">Plein écran</button><button id="nx" aria-label="Carte suivante">→</button></div></section>
 <section class="panel" id="panel"></section>
 </main>
-<footer id="foot"></footer><div id="toast" role="status" popover="manual"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="scene.js?v=77afbf6ee1"></script><script src="app.js?v=abb62416bc"></script></body></html>
+<footer id="foot"></footer><dialog id="bk" aria-label="Classeur"></dialog><div id="toast" role="status" popover="manual"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="scene.js?v=de744e4354"></script><script src="app.js?v=3c78218a90"></script></body></html>
