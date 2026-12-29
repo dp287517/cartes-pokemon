@@ -14,10 +14,10 @@ input:not([type=file]),select{min-height:46px;border:1px solid #ffffff38;backgro
 .note{background:#ffffff14;padding:9px 20px;font-size:15px}
 /* scène */
 .stage{position:relative;overflow:clip;isolation:isolate;background:radial-gradient(58% 48% at 50% 46%,color-mix(in oklab,var(--t2),transparent 30%),transparent 72%),radial-gradient(120% 90% at 50% 0%,color-mix(in oklab,var(--t),#000 12%),color-mix(in oklab,var(--t),#000 72%));transition:background .6s}
-#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#gl.on{cursor:grabbing}
+#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}#gl.on{cursor:grabbing}
 #flat{position:absolute;inset:18% 0 20%;display:grid;place-items:center}#flat img{height:100%;border-radius:4%}
 .stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(46% 46% at 0 0,#000000b0,transparent)}.cap{z-index:1;position:absolute;inset:18px 22px auto;pointer-events:none;text-shadow:0 2px 18px #0009}.cap b{display:block;font:700 clamp(19px,1.7vw,26px)/1.1 Unbounded}.cap .num{font-size:clamp(28px,2.3vw,36px);font-weight:800;line-height:1.1;margin-top:8px}.cap span{display:block;margin-top:4px}.cap i{font-style:normal;font-weight:700}.cap em{font-style:normal}
-.hint{position:absolute;inset:auto 0 126px;margin-inline:auto;width:fit-content;background:#0c0a10d9;border-radius:9px;padding:5px 12px;font-size:14px;pointer-events:none;font-weight:600;transition:opacity .5s}.hint.off{opacity:0}
+.hint{text-align:center;max-width:calc(100% - 30px);position:absolute;inset:auto 0 126px;margin-inline:auto;width:fit-content;background:#0c0a10d9;border-radius:9px;padding:5px 12px;font-size:14px;pointer-events:none;font-weight:600;transition:opacity .5s}.hint.off{opacity:0}
 .ctl{position:absolute;inset:auto 0 18px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.ctl button{min-height:46px;min-width:46px;border-radius:12px;border:1px solid #ffffff40;background:#0c0a10b8;padding:0 15px;font-weight:600}.ctl button:hover{background:#0c0a10}
 body.full{overflow:hidden}body.full .stage{position:fixed;inset:0;z-index:20;height:auto!important}body.full #gl{touch-action:none}
 /* carte nue ou en boîtier */
